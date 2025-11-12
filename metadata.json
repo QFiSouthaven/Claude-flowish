@@ -1,0 +1,5 @@
+{
+  "name": "Claude-Flow Agentic Framework Visualizer",
+  "description": "A dynamic web application that provides a visual representation and simulation of the 'Claude-Flow' agentic framework, showcasing its architectural pillars, agent hierarchy, and operational workflow.",
+  "requestFramePermissions": []
+}
